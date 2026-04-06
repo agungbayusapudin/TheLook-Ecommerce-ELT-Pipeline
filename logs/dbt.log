@@ -1,0 +1,92 @@
+[0m10:38:50.483742 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x12094e990>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1244d64d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x124563f90>]}
+
+
+============================== 10:38:50.486768 | ba8fb032-2d15-4fc0-93f7-051e0f7ede59 ==============================
+[0m10:38:50.486768 [info ] [MainThread]: Running with dbt=1.11.7
+[0m10:38:50.487151 [debug] [MainThread]: running dbt with arguments {'cache_selected_only': 'False', 'use_experimental_parser': 'False', 'write_json': 'True', 'printer_width': '80', 'empty': 'None', 'static_parser': 'True', 'warn_error': 'None', 'profiles_dir': '/Users/macbook/.dbt', 'debug': 'False', 'log_format': 'default', 'version_check': 'True', 'quiet': 'False', 'fail_fast': 'False', 'log_path': 'logs', 'no_print': 'None', 'log_cache_events': 'False', 'partial_parse': 'True', 'invocation_command': 'dbt init', 'use_colors': 'True', 'introspect': 'True', 'target_path': 'None', 'indirect_selection': 'eager', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True'}
+[0m10:38:57.628506 [debug] [MainThread]: Starter project path: /Users/macbook/Documents/Documents/project_pribadi/data-engineer/portofolio/thelook_ecommers/dbt-venv/lib/python3.11/site-packages/dbt/include/starter_project
+[0m10:38:57.648478 [info ] [MainThread]: 
+Your new dbt project "thelook_ecommers" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m10:38:57.649949 [info ] [MainThread]: Setting up your profile.
+[0m10:40:08.256203 [info ] [MainThread]: Profile thelook_ecommers written to /Users/macbook/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m10:40:08.314332 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 77.87496, "process_in_blocks": "0", "process_kernel_time": 0.217678, "process_mem_max_rss": "114851840", "process_out_blocks": "0", "process_user_time": 0.736368}
+[0m10:40:08.315444 [debug] [MainThread]: Command `dbt init` succeeded at 10:40:08.315248 after 77.88 seconds
+[0m10:40:08.316653 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x12454b2d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1245481d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x124408590>]}
+[0m10:40:08.317777 [debug] [MainThread]: Flushing usage events
+[0m10:40:09.476726 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m10:41:10.004779 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1073d6f90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1073d3390>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10746bfd0>]}
+
+
+============================== 10:41:10.007735 | 54a4a3de-0be2-4174-b033-f52bcff6fd17 ==============================
+[0m10:41:10.007735 [info ] [MainThread]: Running with dbt=1.11.7
+[0m10:41:10.008099 [debug] [MainThread]: running dbt with arguments {'empty': 'None', 'no_print': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'use_colors': 'True', 'indirect_selection': 'eager', 'log_format': 'default', 'profiles_dir': '/Users/macbook/.dbt', 'introspect': 'True', 'version_check': 'True', 'fail_fast': 'False', 'warn_error': 'None', 'target_path': 'None', 'log_path': 'logs', 'send_anonymous_usage_stats': 'True', 'cache_selected_only': 'False', 'log_cache_events': 'False', 'quiet': 'False', 'debug': 'False', 'invocation_command': 'dbt init dbt', 'printer_width': '80', 'use_experimental_parser': 'False', 'write_json': 'True', 'partial_parse': 'True', 'static_parser': 'True'}
+[0m10:41:23.360051 [debug] [MainThread]: Starter project path: /Users/macbook/Documents/Documents/project_pribadi/data-engineer/portofolio/thelook_ecommers/dbt-venv/lib/python3.11/site-packages/dbt/include/starter_project
+[0m10:41:23.369727 [info ] [MainThread]: 
+Your new dbt project "thelook_ecommers_dbt" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m10:41:23.370271 [info ] [MainThread]: Setting up your profile.
+[0m10:42:04.116080 [info ] [MainThread]: Profile thelook_ecommers_dbt written to /Users/macbook/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m10:42:04.124331 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 54.160225, "process_in_blocks": "0", "process_kernel_time": 0.259798, "process_mem_max_rss": "114262016", "process_out_blocks": "0", "process_user_time": 0.750051}
+[0m10:42:04.127485 [debug] [MainThread]: Command `dbt init` succeeded at 10:42:04.127166 after 54.16 seconds
+[0m10:42:04.129262 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10746b9d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10747a110>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1074fdbd0>]}
+[0m10:42:04.130374 [debug] [MainThread]: Flushing usage events
+[0m10:42:05.278918 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m10:51:51.222434 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1086c0e50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10874dc50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10874e750>]}
+
+
+============================== 10:51:51.225568 | 881cdd6d-b0ed-41eb-88a3-b71969ceac7a ==============================
+[0m10:51:51.225568 [info ] [MainThread]: Running with dbt=1.11.7
+[0m10:51:51.225929 [debug] [MainThread]: running dbt with arguments {'introspect': 'True', 'printer_width': '80', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'use_experimental_parser': 'False', 'static_parser': 'True', 'log_cache_events': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'empty': 'False', 'use_colors': 'True', 'fail_fast': 'False', 'target_path': 'None', 'write_json': 'True', 'quiet': 'False', 'profiles_dir': '/Users/macbook/.dbt', 'invocation_command': 'dbt run', 'log_format': 'default', 'debug': 'False', 'log_path': 'logs', 'version_check': 'True', 'indirect_selection': 'eager', 'partial_parse': 'True', 'cache_selected_only': 'False', 'no_print': 'None'}
+[0m10:51:51.226385 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /Users/macbook/Documents/Documents/project_pribadi/data-engineer/portofolio/thelook_ecommers/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m10:51:51.228631 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.055339918, "process_in_blocks": "0", "process_kernel_time": 0.150568, "process_mem_max_rss": "114343936", "process_out_blocks": "0", "process_user_time": 0.698391}
+[0m10:51:51.228980 [debug] [MainThread]: Command `dbt run` failed at 10:51:51.228928 after 0.06 seconds
+[0m10:51:51.229224 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1086c1310>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108739550>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x102e45010>]}
+[0m10:51:51.229439 [debug] [MainThread]: Flushing usage events
+[0m10:51:52.769548 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m04:57:41.155819 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109635510>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1096a3cd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1096a3f90>]}
+
+
+============================== 04:57:41.159243 | ce9027bb-55ab-43ca-8210-142f8be44a60 ==============================
+[0m04:57:41.159243 [info ] [MainThread]: Running with dbt=1.11.7
+[0m04:57:41.159621 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'printer_width': '80', 'empty': 'None', 'introspect': 'True', 'cache_selected_only': 'False', 'log_path': 'logs', 'indirect_selection': 'eager', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'target_path': 'None', 'log_cache_events': 'False', 'write_json': 'True', 'invocation_command': 'dbt test', 'quiet': 'False', 'profiles_dir': '/Users/macbook/.dbt', 'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_format': 'default', 'fail_fast': 'False', 'use_experimental_parser': 'False', 'warn_error': 'None', 'use_colors': 'True', 'debug': 'False', 'no_print': 'None'}
+[0m04:57:41.159988 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /Users/macbook/Documents/Documents/project_pribadi/data-engineer/portofolio/thelook_ecommers/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m04:57:41.176261 [debug] [MainThread]: Resource report: {"command_name": "test", "command_success": false, "command_wall_clock_time": 0.07036004, "process_in_blocks": "0", "process_kernel_time": 0.240243, "process_mem_max_rss": "130514944", "process_out_blocks": "0", "process_user_time": 0.755091}
+[0m04:57:41.176710 [debug] [MainThread]: Command `dbt test` failed at 04:57:41.176643 after 0.07 seconds
+[0m04:57:41.176979 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10949ad10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1093b7550>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109623b50>]}
+[0m04:57:41.177246 [debug] [MainThread]: Flushing usage events
+[0m04:57:43.769146 [debug] [MainThread]: An error was encountered while trying to flush usage events

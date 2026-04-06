@@ -1,0 +1,13 @@
+version: 2
+
+sources:
+  - name: thelook_raw
+    schema: raw
+    tables:
+      - name: users
+      - name: orders
+      - name: distribution_centers
+      - name: events
+      - name: inventory_items
+      - name: order_items
+      - name: products

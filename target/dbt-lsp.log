@@ -1,0 +1,11 @@
+==================== 2026-03-17T03:14:55.001966Z | 143dc877-e20c-4c4e-bc16-9d41c33f9ebb ====================
+03:14:55.002149 [info ]: Starting dbt LSP server
+03:14:55.002203 [info ]: Connecting to LSP client on port 8000
+03:14:55.002464 [info ]: Successfully connected to LSP client
+03:14:55.002473 [info ]: Creating LSP service...
+03:14:55.064361 [info ]: Creating LSP server...
+03:14:55.064386 [info ]: Starting LSP server...
+03:14:55.170307 [info ]: Started loading project
+03:14:55.170505 [info ]: Finished loading project [  0.00s]
+03:18:36.715548 [info ]: Started loading project
+03:18:36.718682 [info ]: Finished loading project [  0.00s]

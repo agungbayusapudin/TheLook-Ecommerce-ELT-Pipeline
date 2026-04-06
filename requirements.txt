@@ -1,0 +1,2 @@
+# Untuk development lokal (dbt run dari terminal)
+dbt-postgres

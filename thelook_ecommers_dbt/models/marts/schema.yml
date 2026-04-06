@@ -1,0 +1,17 @@
+version: 2
+
+models:
+  - name: dim_users
+    description: "Dimensi data pengguna"
+
+  - name: dim_product
+    description: "Dimensi data produk beserta distribution center"
+
+  - name: dim_inventory_items
+    description: "Dimensi data inventory item"
+
+  - name: dim_orders_items
+    description: "Dimensi data item per pesanan"
+
+  - name: fact_orders
+    description: "Fact table pesanan dengan agregasi revenue dan jumlah item"

@@ -33,7 +33,7 @@ def ingest_table(table_name: str):
 
     conn = pg_hook.get_connection('postgres_default')
     engine = create_engine(f'postgresql+psycopg2://{conn.login}:{conn.password}@{conn.host}:{conn.port}/{conn.schema}')
-    df.to_sql(table_name, engine, schema='raw', if_exists='replace', index=False, chunksize=10000)
+    df.to_sql(table_name, engine, schema='raw', if_exists='replace', index=False, chunksize=100)
 
 
 with DAG(
@@ -68,8 +68,9 @@ with DAG(
     trigger_dbt = TriggerDagRunOperator(
         task_id='trigger_dbt_transformation',
         trigger_dag_id='dag_2_tranformation_dbt',
-        wait_for_completion=True,
-        poke_interval=30
+        wait_for_completion=False,
+        poke_interval=30,
+        retries=0
     )
 
     create_schema >> ingest_tasks >> trigger_dbt

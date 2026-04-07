@@ -47,6 +47,9 @@ services:
       - GOOGLE_APPLICATION_CREDENTIALS=/opt/airflow/config/gcp-key.json
       - BQ_PROJECT_ID=${BQ_PROJECT_ID}
       - BQ_DATASET=${BQ_DATASET}
+      - POSTGRES_USER=${POSTGRES_USER}
+      - POSTGRES_PASSWORD=${POSTGRES_PASSWORD}
+      - POSTGRES_DB=${POSTGRES_DB}
     volumes:
       - ./airflow/dags:/opt/airflow/dags
       - ./thelook_ecommers_dbt:/opt/airflow/thelook_ecommers_dbt
@@ -69,6 +72,9 @@ services:
       - GOOGLE_APPLICATION_CREDENTIALS=/opt/airflow/config/gcp-key.json
       - BQ_PROJECT_ID=${BQ_PROJECT_ID}
       - BQ_DATASET=${BQ_DATASET}
+      - POSTGRES_USER=${POSTGRES_USER}
+      - POSTGRES_PASSWORD=${POSTGRES_PASSWORD}
+      - POSTGRES_DB=${POSTGRES_DB}
     volumes:
       - ./airflow/dags:/opt/airflow/dags
       - ./thelook_ecommers_dbt:/opt/airflow/thelook_ecommers_dbt

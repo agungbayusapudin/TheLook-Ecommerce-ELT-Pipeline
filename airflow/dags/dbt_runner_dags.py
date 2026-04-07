@@ -22,12 +22,12 @@ with DAG(
     
     dbt_task = BashOperator(
         task_id='run_transformation_dbt',
-        bash_command= 'cd /opt/airflow/thelook_ecommers_dbt && dbt run'
+        bash_command= 'cd /opt/airflow/thelook_ecommers_dbt && dbt run --profiles-dir /opt/airflow/thelook_ecommers_dbt'
     )
 
     dbt_test_task = BashOperator(
         task_id='run_test_transformation_dbt',
-        bash_command='cd /opt/airflow/thelook_ecommers_dbt && dbt test'
+        bash_command='cd /opt/airflow/thelook_ecommers_dbt && dbt test --profiles-dir /opt/airflow/thelook_ecommers_dbt'
     )
 
     dbt_task >> dbt_test_task
